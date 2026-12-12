@@ -8,13 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=gerbera
-PKG_VERSION:=2.5.0
-# ffmpeg (libav*) bumped
+PKG_VERSION:=2.6.1
 PKG_RELEASE:=2
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/gerbera/gerbera/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=e1dd2c710758fbb9f4db6f1afc461bdd1b6c55ef29147d450ab6d90624177f09
+PKG_HASH:=6a7ed1c73bd86bdddd76bcb6c4bcd2e42788a20eb1f3165e0ea9f456abccd3ed
 
 PKG_MAINTAINER:=
 PKG_LICENSE:=GPL-2.0-or-later
@@ -47,6 +46,7 @@ CMAKE_OPTIONS += \
 	-DWITH_TAGLIB=0 \
 	-DWITH_AVCODEC=1 \
 	-DWITH_FFMPEGTHUMBNAILER=1 \
+	-DWITH_ICU=0 \
 	-DWITH_SYSTEMD=0 \
 	-DWITH_DEBUG=0
 
