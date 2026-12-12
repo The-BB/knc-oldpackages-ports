@@ -6,12 +6,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=pugixml
-PKG_VERSION:=1.15
+PKG_VERSION:=1.16
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
-PKG_SOURCE_URL:=https://codeload.github.com/zeux/pugixml/tar.gz/refs/tags/v$(PKG_VERSION)?
-PKG_HASH:=b39647064d9e28297a34278bfb897092bf33b7c487906ddfc094c9e8868bddcb
+PKG_SOURCE_URL:=https://codeload.github.com/zeux/pugixml/tar.gz/v$(PKG_VERSION)?
+PKG_HASH:=4cee1ca4aad395170f4c7a07824f3bdd41f28316c6e1e1090a1425b278ec0b4b
 
 PKG_MAINTAINER:=
 PKG_LICENSE:=MIT
