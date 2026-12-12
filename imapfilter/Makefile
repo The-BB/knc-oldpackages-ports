@@ -8,33 +8,36 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=imapfilter
-PKG_VERSION:=2.8.3
+PKG_VERSION:=2.8.5
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/lefcha/imapfilter/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=a28ee90ac20a996e2fc19cbc36a36c152483085011f3b2ec8dfd913b7a6d9804
+PKG_HASH:=81930d83c99a07305554b2fd283422aefb4f069e13cff971377f3f844e601424
+
+PKG_LICENSE:=MIT
+PKG_LICENSE_FILES:=LICENSE
 
 include $(INCLUDE_DIR)/package.mk
 
 define Package/imapfilter
   SECTION:=mail
   CATEGORY:=Mail
-  DEPENDS:=+liblua +libopenssl +libpcre2
   TITLE:=IMAP server based email filtering
   URL:=http://github.com/lefcha/imapfilter
+  DEPENDS:=+liblua +libopenssl +libpcre2
 endef
 
 define Package/imapfilter/description
-	IMAPFilter is a mail filtering utility. It connects to remote mail
-	servers using the Internet Message Access Protocol (IMAP), sends
-	searching queries to the server and processes mailboxes based on the
-	results. It can be used to delete, copy, move, flag, etc. messages
-	residing in mailboxes at the same or different mail servers. The 4rev1
-	and 4 versions of the IMAP protocol are supported.
+  IMAPFilter is a mail filtering utility. It connects to remote mail
+  servers using the Internet Message Access Protocol (IMAP), sends
+  searching queries to the server and processes mailboxes based on the
+  results. It can be used to delete, copy, move, flag, etc. messages
+  residing in mailboxes at the same or different mail servers. The 4rev1
+  and 4 versions of the IMAP protocol are supported.
 
-	IMAPFilter uses the Lua programming language as a configuration and
-	extension language.
+  IMAPFilter uses the Lua programming language as a configuration and
+  extension language.
 endef
 
 define Build/Compile
