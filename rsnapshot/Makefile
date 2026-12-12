@@ -13,13 +13,13 @@ PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/rsnapshot/rsnapshot/tar.gz/refs/tags/$(PKG_VERSION)?
-PKG_HASH:=88d2b53d0807d6c7f9a803fc19f5a64fcb028d9dad6a880ca9941a1d5e730742
+PKG_HASH:=8f6af8046ee6b0293b26389d08cb6950c7f7ddfffc1f74eefcb087bd49d44f62
 
 PKG_LICENSE:=GPL-2.0-only
 PKG_LICENSE_FILES:=COPYING
 
+PKG_FIXUP:=autoreconf
 PKG_INSTALL:=1
-PKG_BUILD_PARALLEL:=1
 
 include $(INCLUDE_DIR)/package.mk
 
@@ -72,11 +72,6 @@ CONFIGURE_VARS += \
 	ac_cv_path_RM=/opt/bin/rm \
 	ac_cv_path_DU=/opt/bin/du \
 	ac_cv_path_SSH=/opt/bin/ssh
-
-define Build/Configure
-	( cd $(PKG_BUILD_DIR); ./autogen.sh; )
-	$(call Build/Configure/Default)
-endef
 
 define Package/rsnapshot/install
 	$(INSTALL_DIR) $(1)/opt/bin
