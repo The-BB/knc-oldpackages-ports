@@ -61,5 +61,12 @@ define Package/tftpd-hpa/install
 	$(INSTALL_BIN) $(PKG_BUILD_DIR)/tftpd/tftpd $(1)/opt/sbin/tftpd-hpa
 endef
 
+# XXX musl
+define Package/tftp-hpa/extra_provides
+	echo 'libc.so.6'
+endef
+
+Package/tftpd-hpa/extra_provides=$(Package/tftp-hpa/extra_provides)
+
 $(eval $(call BuildPackage,tftp-hpa))
 $(eval $(call BuildPackage,tftpd-hpa))
