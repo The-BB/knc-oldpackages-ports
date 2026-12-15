@@ -30,7 +30,7 @@ define Package/gerbera
   TITLE:=A free media server
   URL:=https://gerbera.io
   DEPENDS:=+curl +duktape +libexif +libexiv2 +libffmpeg +libffmpegthumbnailer
-  DEPENDS+= +libfmt +libmagic +libsqlite3 +libupnp +libuuid
+  DEPENDS+= +libfmt +jsoncpp +libmagic +libsqlite3 +libupnp +libuuid
 endef
 
 define Package/gerbera/description
