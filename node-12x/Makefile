@@ -24,7 +24,7 @@ PKG_CPE_ID:=cpe:/a:nodejs:node.js
 #HOST_BUILD_DEPENDS:=python3/host
 #HOST_BUILD_PARALLEL:=1
 
-PKG_BUILD_DEPENDS:=python3/host
+PKG_BUILD_DEPENDS:=python-packaging/host
 PKG_BUILD_PARALLEL:=1
 PKG_INSTALL:=1
 PKG_BUILD_FLAGS:=no-mips16
